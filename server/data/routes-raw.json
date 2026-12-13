@@ -1,0 +1,428 @@
+[
+  {
+    "number": 1,
+    "name": "Khanugaon - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Khanugaon", "time": "09:10" },
+      { "name": "Lalghati", "time": "09:20" },
+      { "name": "Koh-e-Fiza", "time": "09:23", "aliases": ["koh e fiza"] },
+      { "name": "Pari Park", "time": "09:28", "aliases": ["paripark"] },
+      { "name": "Shahjahanabad Pani Tanki", "time": "09:30", "aliases": ["shajanabad pani tankI"] },
+      { "name": "Thana (Shahjahanabad)", "time": "09:32", "aliases": ["thana"] },
+      { "name": "Taj Mahal", "time": "09:33", "aliases": ["taj mahal"] },
+      { "name": "Royal Market", "time": "09:35" },
+      { "name": "Peer Gate", "time": "09:37", "note": "PDF typo 08:37 corrected to 09:37" },
+      { "name": "Moti Masjid", "time": "09:41", "note": "PDF typo 08:41 corrected to 09:41" },
+      { "name": "Kamla Park", "time": "09:43", "note": "PDF typo 08:43 corrected to 09:43" },
+      { "name": "Polytechnic Square", "time": "09:46", "aliases": ["polytechniq"] },
+      { "name": "Link Road No. 1", "time": "09:49", "aliases": ["Link Road No.1"] },
+      { "name": "LNCT College", "time": "10:10", "aliases": ["college"] }
+    ]
+  },
+  {
+    "number": 2,
+    "name": "Danish Kunj - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Danish Kunj", "time": "09:10", "aliases": ["Danish"] },
+      { "name": "Akriti Eco City", "time": "09:15", "aliases": ["akriti eco coity"] },
+      { "name": "Indus", "time": "09:18" },
+      { "name": "Rohit Nagar", "time": "09:20" },
+      { "name": "Trilanga", "time": "09:23" },
+      { "name": "Aura Mall", "time": "09:24" },
+      { "name": "Shivay Complex", "time": "09:26" },
+      { "name": "1100 Quarters", "time": "09:30" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 3,
+    "name": "Baghsewaniya - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Baghsewaniya Police Station", "time": "09:15", "aliases": ["Baaghsewaniya police Station"] },
+      { "name": "Raja Bhoj", "time": "09:18" },
+      { "name": "Central Plaza", "time": "09:21" },
+      { "name": "Mount Carmel", "time": "09:27" },
+      { "name": "Rameshwaram", "time": "09:30" },
+      { "name": "Global Park City", "time": "09:32" },
+      { "name": "Spring Valley", "time": "09:34" },
+      { "name": "Signature 360", "time": "09:36" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 4,
+    "name": "Amrai - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Amrai", "time": "09:15" },
+      { "name": "BDA", "time": "09:20" },
+      { "name": "Sagar Public School", "time": "09:22" },
+      { "name": "Barkheda Pathani", "time": "09:25" },
+      { "name": "Vijay Market", "time": "09:27" },
+      { "name": "AdhaarShila", "time": "09:33" },
+      { "name": "Rishipuram", "time": "09:36" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 5,
+    "name": "Railway Colony - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Railway Colony", "time": "09:15" },
+      { "name": "Shakti Nagar Complex", "time": "09:17" },
+      { "name": "Panchvati", "time": "09:19" },
+      { "name": "Gulab Garden", "time": "09:21" },
+      { "name": "Higher Secondary Square", "time": "09:23" },
+      { "name": "Piplani", "time": "09:28" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 6,
+    "name": "Vidya Sagar College - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Vidya Sagar College", "time": "09:45" },
+      { "name": "Awadhpuri Chouraha", "time": "09:48" },
+      { "name": "SOS", "time": "09:54" },
+      { "name": "Gopal Nagar", "time": "09:56" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 7,
+    "name": "Dana Pani - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Dana Pani", "time": "09:10" },
+      { "name": "12 No.", "time": "09:15" },
+      { "name": "Sai Board", "time": "09:16" },
+      { "name": "11 No.", "time": "09:17", "aliases": ["11 no"] },
+      { "name": "10.1/2", "time": "09:19" },
+      { "name": "Fracture Hospital", "time": "09:21" },
+      { "name": "Habibganj Naka", "time": "09:25" },
+      { "name": "Narmada Hospital", "time": "09:27" },
+      { "name": "Pragati Petrol Pump", "time": "09:30" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 8,
+    "name": "Jyoti Talkies - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Jyoti Talkies", "time": "09:40" },
+      { "name": "Chetak Bridge", "time": "09:45" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 9,
+    "name": "Neelbad - LNCT College",
+    "end_time": "10:05",
+    "stops": [
+      { "name": "Neelbad", "time": "08:50" },
+      { "name": "Bhadbhada", "time": "08:55", "aliases": ["bhadbahada"] },
+      { "name": "Police Line", "time": "09:00" },
+      { "name": "Depot", "time": "09:05", "aliases": ["depo"] },
+      { "name": "Jawahar Chowk", "time": "09:08" },
+      { "name": "RangMahal Chouraha", "time": "09:11" },
+      { "name": "Roshanpura Chouraha", "time": "09:13" },
+      { "name": "Teen Shed", "time": "09:15" },
+      { "name": "Mata Mandir", "time": "09:18" },
+      { "name": "St. Mary", "time": "09:22", "aliases": ["st mary"] },
+      { "name": "5 No. Dudh Dairy", "time": "09:24", "aliases": ["5 no dudh dairy"] },
+      { "name": "6 No.", "time": "09:26", "aliases": ["6 no"] },
+      { "name": "Board Office", "time": "09:28" },
+      { "name": "LNCT College", "time": "10:05" }
+    ]
+  },
+  {
+    "number": 10,
+    "name": "Geetanjali Complex - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Geetanjali Complex", "time": "09:07" },
+      { "name": "PNT", "time": "09:10" },
+      { "name": "Nehru Nagar", "time": "09:12" },
+      { "name": "Kamla Nagar Thana", "time": "09:15", "aliases": ["kamla naagr thana"] },
+      { "name": "Vaishali Nagar", "time": "09:17" },
+      { "name": "MANIT", "time": "09:23" },
+      { "name": "Second Stop Bus No.", "time": "09:25", "aliases": ["2nd stop"] },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 11,
+    "name": "New Sabji Mandi - LNCT College",
+    "end_time": "10:05",
+    "stops": [
+      { "name": "New Sabji Mandi", "time": "09:10" },
+      { "name": "Ganesh Nagar", "time": "09:13" },
+      { "name": "Foota Maqbara", "time": "09:14" },
+      { "name": "Bus Stand", "time": "09:16" },
+      { "name": "Alpana", "time": "09:19" },
+      { "name": "Sangam Talkies", "time": "09:22" },
+      { "name": "Jaishree Hostel", "time": "09:23" },
+      { "name": "Bajariya Police Station", "time": "09:25" },
+      { "name": "Pushpa Nagar", "time": "09:27" },
+      { "name": "LNCT College", "time": "10:05" }
+    ]
+  },
+  {
+    "number": 12,
+    "name": "DIG Bungalow - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "DIG", "time": "09:25", "aliases": ["DIG Bungalow"] },
+      { "name": "Sindhi Colony", "time": "09:27" },
+      { "name": "Bhopal Talkies", "time": "09:30" },
+      { "name": "Bus Stand", "time": "09:33" },
+      { "name": "Lady Hospital", "time": "09:37" },
+      { "name": "Lily Talkies", "time": "09:38" },
+      { "name": "Zinci", "time": "09:41" },
+      { "name": "Prabhat", "time": "09:43" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 13,
+    "name": "Coach Factory - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Coach Factory", "time": "09:15" },
+      { "name": "Dwarka Nagar", "time": "09:18" },
+      { "name": "Railway Station", "time": "09:20" },
+      { "name": "Habibia School", "time": "09:21" },
+      { "name": "Pushpa Nagar", "time": "09:23" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 14,
+    "name": "Famous Hotel - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Famous Hotel", "time": "09:25" },
+      { "name": "Ashoka Garden Thana", "time": "09:27" },
+      { "name": "Dussera Maidan", "time": "09:29" },
+      { "name": "Gopi Hotel", "time": "09:31" },
+      { "name": "Prabhat", "time": "09:33" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 15,
+    "name": "Bharat Talkies - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Bharat Talkies", "time": "09:40" },
+      { "name": "Barkhedi", "time": "09:43" },
+      { "name": "Capital Petrol Pump", "time": "09:45" },
+      { "name": "Prabhat", "time": "09:47" },
+      { "name": "Apsara", "time": "09:49" },
+      { "name": "Bijli Gate", "time": "09:51" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 16,
+    "name": "Bima Hospital - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Bima Hospital", "time": "09:50" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 17,
+    "name": "Piplani - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Piplani", "time": "09:50" },
+      { "name": "Kalpana Nagar", "time": "09:52" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 18,
+    "name": "New Minal - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "New Minal", "time": "09:30" },
+      { "name": "Minal", "time": "09:32" },
+      { "name": "J.K. Road", "time": "09:35" },
+      { "name": "Sanskriti Hostel", "time": "09:50", "aliases": ["sankriti hostel"] },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 19,
+    "name": "Shravankanta - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Shravankanta", "time": "09:35" },
+      { "name": "Tea point (Nizamuddin)", "time": "09:37", "aliases": ["Tea point(Nizamuddin)"] },
+      { "name": "Bharat Nagar", "time": "09:39" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 20,
+    "name": "Bhartiya Niketan - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Bhartiya Niketan", "time": "09:30" },
+      { "name": "Gautam Nagar", "time": "09:30" },
+      { "name": "Rachna Nagar", "time": "09:33" },
+      { "name": "Subhas Nagar Fatak", "time": "09:35" },
+      { "name": "Prabhat", "time": "09:37" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 21,
+    "name": "Ayodhya Nagar - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Ayodhya Nagar", "time": "09:45" },
+      { "name": "Narela Jod", "time": "09:50" },
+      { "name": "Rajiv Nagar", "time": "09:52" },
+      { "name": "Tanatan Dhaba", "time": "09:52" },
+      { "name": "Prakash Nagar", "time": "09:54" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 22,
+    "name": "Prakash Nagar - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Prakash Nagar", "time": "09:40" },
+      { "name": "Sabji Mandi", "time": "09:42" },
+      { "name": "Siddhartha Lake", "time": "09:47", "aliases": ["sidhrtha lake"] },
+      { "name": "Patel Nagar", "time": "09:52" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 23,
+    "name": "Ayappa Mandir - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Ayappa Mandir", "time": "09:05" },
+      { "name": "Gandhi Nagar", "time": "09:15" },
+      { "name": "Asharam Bapu Chouraha", "time": "09:20" },
+      { "name": "Karond", "time": "09:30" },
+      { "name": "Peoples Hospital", "time": "09:33" },
+      { "name": "Bhanpur", "time": "09:35" },
+      { "name": "Sagar Estate", "time": "09:38" },
+      { "name": "Ayodhya Nagar", "time": "09:40" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 24,
+    "name": "Anand Nagar - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Anand Nagar", "time": "09:55" },
+      { "name": "Siddhartha Lake", "time": "09:57", "aliases": ["sidhrtha lake"] },
+      { "name": "Patel Nagar", "time": "09:59" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 25,
+    "name": "Sehore - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Sehore Bus Stand", "time": "08:35" },
+      { "name": "Bairagarh", "time": "09:05" },
+      { "name": "Lalghati", "time": "09:15" },
+      { "name": "Panchvati", "time": "09:18" },
+      { "name": "Data Colony", "time": "09:21" },
+      { "name": "Asharam Bapu Chouraha", "time": "09:25" },
+      { "name": "Rajiv Gandhi", "time": "09:30", "aliases": ["ragiv gandhi"] },
+      { "name": "Karond", "time": "09:35" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 26,
+    "name": "Nayapura Kolar - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Nayapura Kolar Road", "time": "09:05" },
+      { "name": "Banjari", "time": "09:10" },
+      { "name": "Bima Kunj", "time": "09:12", "aliases": ["bimakunj"] },
+      { "name": "Shalimar", "time": "09:15" },
+      { "name": "Bansal Hospital", "time": "09:17" },
+      { "name": "Manisha Market", "time": "09:19", "aliases": ["manisha"] },
+      { "name": "Shaitan Singh Chouraha", "time": "09:20" },
+      { "name": "1100 Quarters", "time": "09:22" },
+      { "name": "E-7", "time": "09:24", "aliases": ["e -7"] },
+      { "name": "7 No.", "time": "09:26", "aliases": ["7 no"] },
+      { "name": "Parul Hospital", "time": "09:28" },
+      { "name": "Board Office Chouraha", "time": "09:30", "aliases": ["board office"] },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 27,
+    "name": "Sarvdharam - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Sarvdharam", "time": "09:15" },
+      { "name": "Kali Mata Mandir (Chunabhatti)", "time": "09:19", "aliases": ["Kali Mata Mandir(Chunabhatti)"] },
+      { "name": "Suyash Hospital", "time": "09:22" },
+      { "name": "Petrol Pump (Kolar)", "time": "09:25", "aliases": ["Petrol Pump"] },
+      { "name": "Kolar Guest House", "time": "09:30" },
+      { "name": "Akshay Hospital", "time": "09:32" },
+      { "name": "Char Imli Tiraha", "time": "09:34" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 28,
+    "name": "Obedullahganj - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Obedullah Ganj", "time": "08:45" },
+      { "name": "Mandideep", "time": "09:05", "aliases": ["madideep"] },
+      { "name": "Samardha", "time": "09:10" },
+      { "name": "11 Mile", "time": "09:13" },
+      { "name": "Misrod", "time": "09:17" },
+      { "name": "Vidya Nagar", "time": "09:20" },
+      { "name": "Bagh Sevaniya", "time": "09:22", "aliases": ["bagh sevaniya"] },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 29,
+    "name": "Vidisha - Raisen - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "Vidisha City Center", "time": "08:35" },
+      { "name": "Raisen", "time": "09:05" },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  },
+  {
+    "number": 30,
+    "name": "J.K. Hospital - LNCT College",
+    "end_time": "10:10",
+    "stops": [
+      { "name": "J. K. Hospital", "time": "09:10", "aliases": ["JK Hospital"] },
+      { "name": "Bima Kunj", "time": "09:15" },
+      { "name": "Bansal Hospital", "time": "09:25" },
+      { "name": "Manisha Market", "time": "09:27" },
+      { "name": "Banskhedi", "time": "09:35", "aliases": ["Basnskhedi"] },
+      { "name": "LNCT College", "time": "10:10" }
+    ]
+  }
+]
