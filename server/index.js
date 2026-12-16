@@ -58,6 +58,14 @@ app.use('/api/routes', routesRouter);
 app.use('/api/live', createLiveRouter(broadcastRouteUpdate));
 app.use('/api/admin', createAdminRouter(broadcastRouteUpdate));
 
+// Serve the built React app
+const path = require('path');
+const clientDist = path.join(__dirname, '../client/dist');
+app.use(express.static(clientDist));
+app.get(/^(?!\/api).*/, (_req, res) => {
+  res.sendFile(path.join(clientDist, 'index.html'));
+});
+
 // Sweep stale/expired buses every 30s
 const sweepTimer = setInterval(() => {
   try {
